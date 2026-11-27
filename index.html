@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FarmaBusca – compare preços de remédios perto de você</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+ <a class="logo" href="#"><svg width="40" height="44" viewBox="0 0 40 44" aria-hidden="true"><path d="M20 1C9.5 1 2 8.6 2 18c0 8.5 11 20 15 24 .8-.7 2.600-2.200 4.600-4.400A9 9 0 1 1 33 19.500c.6-1.200 1-2.500 1-3.800C34 8 28 1 20 1Z" fill="#1f7a6d"/><path d="M17.500 8h5v5.500H28v5h-5.500V24h-5v-5.500H12v-5h5.500Z" fill="#fff"/><circle cx="30" cy="31" r="6.500" fill="#fff" stroke="#f5a623" stroke-width="3"/><path d="m34.500 36 4 4" stroke="#f5a623" stroke-width="3.500" stroke-linecap="round"/></svg><span>Farma<b>Busca</b></span></a>
+ <span class="tag">Protótipo para apresentação · dados fictícios</span>
+</header>
+
+<h1>Seu remédio mais barato, da farmácia mais perto.</h1>
+<p class="lead">Informe seu CEP e monte a lista de remédios. A FarmaBusca compara as farmácias da sua região e mostra onde comprar, inclusive dividindo a compra para pagar menos.</p>
+
+<form class="panel" id="f" autocomplete="off">
+ <div class="row">
+  <div>
+   <label for="cep">Seu CEP</label>
+   <input type="text" id="cep" inputmode="numeric" maxlength="9" placeholder="36570-000">
+   <div class="hint" id="cepinfo">Usamos o CEP para achar as farmácias mais próximas.</div>
+  </div>
+  <div>
+   <label for="q">Remédios da receita</label>
+   <input type="text" id="q" placeholder="Busque por nome ou princípio ativo: losartana, metformina…">
+   <div class="opts" id="opts" role="group" aria-label="Remédios disponíveis"></div>
+  </div>
+ </div>
+ <div class="lbl">Sua cesta</div>
+ <div class="cart" id="cart"></div>
+ <div class="go">
+  <button class="btn" id="go" type="submit" disabled>Comparar preços</button>
+  <span class="err" id="err" role="alert"></span>
+ </div>
+ <div class="hint">Medicamentos controlados não aparecem neste protótipo.</div>
+</form>
+
+<section id="res" hidden aria-live="polite">
+ <div class="resbar">
+  <h2 id="rt">Resultado</h2>
+  <div class="seg" role="group" aria-label="Forma de recebimento">
+   <button type="button" id="m-del" aria-pressed="true">Entrega expressa</button>
+   <button type="button" id="m-pick" aria-pressed="false">Retirar na loja</button>
+  </div>
+ </div>
+ <div class="sav" id="sav"></div>
+ <div class="cards" id="cards"></div>
+ <div class="scroll"><table id="tbl"></table></div>
+</section>
+
+<section class="pitch">
+ <h2>Como a FarmaBusca gera receita</h2>
+ <p class="lead lead-compact">O consumidor usa de graça. A receita vem das farmácias parceiras, começando por Viçosa-MG com 10 farmácias.</p>
+ <div class="grid3">
+  <div class="panel"><b>R$ 894</b><span>Assinaturas: 6 farmácias × R$ 149 por mês, com integração ao sistema e relatórios de preço.</span></div>
+  <div class="panel"><b>R$ 1.600</b><span>Comissões: 400 pedidos × R$ 4 por mês, cobradas das farmácias.</span></div>
+  <div class="panel"><b>R$ 450</b><span>Destaques patrocinados: 3 farmácias × R$ 150 por mês.</span></div>
+ </div>
+ <div class="grid3">
+  <div class="panel"><b>R$ 2.944</b><span>Faturamento mensal estimado com 10 farmácias, perto do ponto de equilíbrio (despesas de R$ 3.000).</span></div>
+  <div class="panel"><b>R$ 4.490</b><span>Faturamento com 15 farmácias e 600 pedidos, com resultado operacional de cerca de R$ 990 por mês.</span></div>
+  <div class="panel"><b>R$ 60.000</b><span>Investimento inicial para o MVP: capital dos fundadores, investidor-anjo, editais e parceiros.</span></div>
+ </div>
+ <p class="note">Valores fictícios, usados para ilustrar o modelo. O resultado operacional não é lucro líquido: ainda há impostos, taxas de pagamento e custos variáveis.</p>
+</section>
+<footer>FarmaBusca · protótipo acadêmico · nomes de farmácias, preços e estoques fictícios</footer>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
