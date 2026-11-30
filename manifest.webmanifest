@@ -1,0 +1,20 @@
+{
+  "name": "FarmaBusca – compare preços de remédios",
+  "short_name": "FarmaBusca",
+  "description": "Seu remédio mais barato, da farmácia mais perto. Compare preços de medicamentos nas farmácias da sua região.",
+  "lang": "pt-BR",
+  "id": "./",
+  "start_url": "./?origem=app",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbf4e9",
+  "theme_color": "#1f7a6d",
+  "categories": ["health", "medical", "shopping"],
+  "icons": [
+    { "src": "img/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "img/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "img/icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "img/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
